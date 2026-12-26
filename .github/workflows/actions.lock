@@ -8,7 +8,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
         - 're-actors/alls-green@v1.3.0'
-        - 'ruby/setup-ruby@v1.346.0'
+        - 'ruby/setup-ruby@v1.351.0'
     '.github/workflows/dependabot-manager.yml': []
     '.github/workflows/deploy-pages.yml':
         - 'act10ns/slack@v2.2.0'
@@ -22,7 +22,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'actions/setup-node@v7.2.0'
-        - 'ruby/setup-ruby@v1.346.0'
+        - 'ruby/setup-ruby@v1.351.0'
         - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/rbs-collection-updater.yml': []
     '.github/workflows/verify-actions-lockfile.yml': []
@@ -79,9 +79,9 @@ dependencies:
         commit: 'sha1-b5b5b37504aa4183270bd3d855c52a67f212be35'
         owner_id: 46427759
         repo_id: 434447646
-    'ruby/setup-ruby@v1.346.0':
-        ref: 'v1.346.0'
-        commit: 'sha1-13841a643d859a0b8166ebb0211afbf488121be4'
+    'ruby/setup-ruby@v1.351.0':
+        ref: 'v1.351.0'
+        commit: 'sha1-c04864c8440636611d91260c6d4f607989d5d39e'
         owner_id: 210414
         repo_id: 231208785
     'step-security/harden-runner@v2.24.1':
