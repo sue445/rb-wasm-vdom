@@ -9,6 +9,7 @@ workflows:
         - 'actions/setup-node@v7.2.0'
         - 're-actors/alls-green@v1.3.0'
         - 'ruby/setup-ruby@v1.351.0'
+    '.github/workflows/bundler-updater.yml': []
     '.github/workflows/dependabot-manager.yml': []
     '.github/workflows/deploy-pages.yml':
         - 'act10ns/slack@v2.2.0'
