@@ -2,7 +2,11 @@
 path: ".gem_rbs_collection"
 gems:
 - name: json
-  version: '0'
+  version: '3.0'
   source:
-    type: stdlib
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4c79a6c51162eb00619eaed6fa65241c0f1c421e
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
 gemfile_lock_path: Gemfile.lock
